@@ -5,11 +5,11 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:6e40c9&height=220&section=header&text=Tariq%20Ben-dallah&fontSize=42&fontColor=e6edf3&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Systems%20Thinker%20%7C%2042%20Alumni&descSize=16&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:6e40c9&height=220&section=header&text=Tariq%20Ben-dallah&fontSize=42&fontColor=e6edf3&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20Systems%20Thinker%20%7C%201337%20(42%20Network)&descSize=16&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%"/>
 
 <!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=6E40C9&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=Building+privacy-first+health+systems+%F0%9F%94%92;Crafting+real-time+collaborative+tools+%E2%9A%A1;Exploring+CRDTs+%26+distributed+systems+%F0%9F%8C%90" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=6E40C9&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Building+privacy-first+health+systems+%F0%9F%94%92;Crafting+real-time+collaborative+tools+%E2%9A%A1;Exploring+CRDTs+%26+distributed+systems+%F0%9F%8C%90" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -30,7 +30,7 @@
 const tariq: Developer = {
     name: "Tariq Ben-dallah",
     location: "🌍 Morocco",
-    education: "🎓 42 Network Alumni",
+    education: "🎓 UM6P - 1337 Coding School (42 Network)",
     focus: [
         "Full-Stack Web Development",
         "Privacy-First Systems",
