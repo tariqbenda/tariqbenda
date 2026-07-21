@@ -190,9 +190,9 @@ const tariq: Developer = {
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-tariqbenda-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tariqbenda)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tariq%20Ben--dallah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tariqbenda)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tariq%20Ben--dallah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/tariqbenda](https://www.linkedin.com/in/tariq-ben-dallah-416381199/))
 [![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@tariqbenda)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tariq.bendallah@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:t.bendallah@gmail.com)
 
 </div>
 
